@@ -3,6 +3,9 @@ title: "Write together kit: group project, app and company docs"
 niv:
   version: 1
   icon: ph:users-three:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-write-together-kit.png
   properties:
     - id: title
       label: Title
