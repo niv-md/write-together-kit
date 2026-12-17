@@ -2,6 +2,7 @@
 title: "House rules for writing app docs together"
 niv:
   version: 1
+  icon: ph:handshake:fill:blue
   properties:
     - id: title
       label: Title

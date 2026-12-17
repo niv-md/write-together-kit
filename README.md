@@ -2,6 +2,7 @@
 title: "Write together kit: group project, app and company docs"
 niv:
   version: 1
+  icon: ph:users-three:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "New employee onboarding checklist template"
 niv:
   version: 1
+  icon: ph:identification-card:fill:blue
   properties:
     - id: title
       label: Title

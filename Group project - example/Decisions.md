@@ -2,6 +2,7 @@
 title: "Group project decision log: a filled-in example"
 niv:
   version: 1
+  icon: ph:scales:fill:blue
   properties:
     - id: title
       label: Title

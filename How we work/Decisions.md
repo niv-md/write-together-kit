@@ -2,6 +2,7 @@
 title: "Company decision log template"
 niv:
   version: 1
+  icon: ph:scales:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "Release checklist template with rollback steps"
 niv:
   version: 1
+  icon: ph:rocket-launch:fill:blue
   properties:
     - id: title
       label: Title

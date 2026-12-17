@@ -2,6 +2,7 @@
 title: "Team tools list template for company docs"
 niv:
   version: 1
+  icon: ph:hammer:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "Group project report: a half-written example"
 niv:
   version: 1
+  icon: ph:file-text:fill:blue
   properties:
     - id: title
       label: Title

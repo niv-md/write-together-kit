@@ -2,6 +2,7 @@
 title: "Who does what: group project task split template"
 niv:
   version: 1
+  icon: ph:kanban:fill:blue
   properties:
     - id: title
       label: Title

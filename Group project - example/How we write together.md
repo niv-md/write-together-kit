@@ -2,6 +2,7 @@
 title: "Group project house rules: a filled-in example"
 niv:
   version: 1
+  icon: ph:handshake:fill:blue
   properties:
     - id: title
       label: Title

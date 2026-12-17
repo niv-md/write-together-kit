@@ -2,6 +2,7 @@
 title: "Technical decision record template (ADR-lite)"
 niv:
   version: 1
+  icon: ph:scales:fill:blue
   properties:
     - id: title
       label: Title

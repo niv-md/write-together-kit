@@ -2,6 +2,7 @@
 title: "App setup guide template for a shared codebase"
 niv:
   version: 1
+  icon: ph:wrench:fill:blue
   properties:
     - id: title
       label: Title

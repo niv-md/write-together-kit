@@ -2,6 +2,7 @@
 title: "How we run a project: a team process template"
 niv:
   version: 1
+  icon: ph:briefcase:fill:blue
   properties:
     - id: title
       label: Title

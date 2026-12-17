@@ -2,6 +2,7 @@
 title: "Group project sources: a filled-in example"
 niv:
   version: 1
+  icon: ph:books:fill:blue
   properties:
     - id: title
       label: Title

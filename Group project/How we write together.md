@@ -2,6 +2,7 @@
 title: "House rules for writing a group project together"
 niv:
   version: 1
+  icon: ph:handshake:fill:blue
   properties:
     - id: title
       label: Title

@@ -2,6 +2,7 @@
 title: "Group project brief: a filled-in example"
 niv:
   version: 1
+  icon: ph:clipboard-text:fill:blue
   properties:
     - id: title
       label: Title

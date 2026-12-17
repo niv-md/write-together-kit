@@ -2,6 +2,7 @@
 title: "Team FAQ template for company docs"
 niv:
   version: 1
+  icon: ph:question:fill:blue
   properties:
     - id: title
       label: Title

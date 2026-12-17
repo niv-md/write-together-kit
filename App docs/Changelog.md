@@ -2,6 +2,7 @@
 title: "Changelog template for an app's users"
 niv:
   version: 1
+  icon: ph:clock-counter-clockwise:fill:blue
   properties:
     - id: title
       label: Title

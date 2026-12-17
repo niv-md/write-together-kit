@@ -2,6 +2,7 @@
 title: "Sources list template for a group project"
 niv:
   version: 1
+  icon: ph:books:fill:blue
   properties:
     - id: title
       label: Title

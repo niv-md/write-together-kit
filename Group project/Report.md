@@ -2,6 +2,7 @@
 title: "Group project report template"
 niv:
   version: 1
+  icon: ph:file-text:fill:blue
   properties:
     - id: title
       label: Title

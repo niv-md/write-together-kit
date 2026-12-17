@@ -2,6 +2,7 @@
 title: "Who does what: a filled-in group project example"
 niv:
   version: 1
+  icon: ph:kanban:fill:blue
   properties:
     - id: title
       label: Title
