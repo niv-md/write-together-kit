@@ -3,6 +3,9 @@ title: "Changelog template for an app's users"
 niv:
   version: 1
   icon: ph:clock-counter-clockwise:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-app-docs.png
   properties:
     - id: title
       label: Title

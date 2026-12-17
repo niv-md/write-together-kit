@@ -40,6 +40,12 @@ Start with `Group project - example/` if you want to see the method before you u
 
 Niv is free on Mac, Windows and Linux; iOS and Android coming soon. On the Free plan, a Space holds up to three people, invitations included.
 
+```niv:button
+label: Download Niv
+link: https://niv.md/download
+style: primary
+```
+
 ## Your first session (10 minutes, everyone in the Space)
 
 1. **Minutes 0 to 2.** Everyone opens **How we write together** and reads it. Write the name of the person who does the final read.
@@ -59,4 +65,5 @@ At the end you have the first note filled in, an owner for every part, house rul
 
 ## One Space per group of people
 
-Anyone you invite to a Space can read every note in it. Keep each pack in its own Space: the group project in one, work in another.
+> [!warning]
+> Anyone you invite to a Space can read every note in it. Keep each pack in its own Space: the group project in one, work in another.

@@ -3,6 +3,9 @@ title: "House rules for writing company docs together"
 niv:
   version: 1
   icon: ph:handshake:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-how-we-work.png
   properties:
     - id: title
       label: Title

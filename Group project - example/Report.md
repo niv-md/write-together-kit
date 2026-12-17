@@ -3,6 +3,9 @@ title: "Group project report: a half-written example"
 niv:
   version: 1
   icon: ph:file-text:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project-example.png
   properties:
     - id: title
       label: Title

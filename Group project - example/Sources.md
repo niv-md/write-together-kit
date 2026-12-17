@@ -3,6 +3,9 @@ title: "Group project sources: a filled-in example"
 niv:
   version: 1
   icon: ph:books:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project-example.png
   properties:
     - id: title
       label: Title

@@ -3,6 +3,9 @@ title: "New employee onboarding checklist template"
 niv:
   version: 1
   icon: ph:identification-card:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-how-we-work.png
   properties:
     - id: title
       label: Title

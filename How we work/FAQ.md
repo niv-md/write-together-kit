@@ -3,6 +3,9 @@ title: "Team FAQ template for company docs"
 niv:
   version: 1
   icon: ph:question:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-how-we-work.png
   properties:
     - id: title
       label: Title

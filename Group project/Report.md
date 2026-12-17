@@ -3,6 +3,9 @@ title: "Group project report template"
 niv:
   version: 1
   icon: ph:file-text:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project.png
   properties:
     - id: title
       label: Title

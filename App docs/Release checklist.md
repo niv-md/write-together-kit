@@ -3,6 +3,9 @@ title: "Release checklist template with rollback steps"
 niv:
   version: 1
   icon: ph:rocket-launch:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-app-docs.png
   properties:
     - id: title
       label: Title

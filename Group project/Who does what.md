@@ -3,6 +3,9 @@ title: "Who does what: group project task split template"
 niv:
   version: 1
   icon: ph:kanban:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project.png
   properties:
     - id: title
       label: Title

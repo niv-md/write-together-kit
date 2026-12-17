@@ -3,6 +3,9 @@ title: "App setup guide template for a shared codebase"
 niv:
   version: 1
   icon: ph:wrench:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-app-docs.png
   properties:
     - id: title
       label: Title

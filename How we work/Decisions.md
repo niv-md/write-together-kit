@@ -3,6 +3,9 @@ title: "Company decision log template"
 niv:
   version: 1
   icon: ph:scales:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-how-we-work.png
   properties:
     - id: title
       label: Title

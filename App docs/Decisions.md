@@ -3,6 +3,9 @@ title: "Technical decision record template (ADR-lite)"
 niv:
   version: 1
   icon: ph:scales:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-app-docs.png
   properties:
     - id: title
       label: Title

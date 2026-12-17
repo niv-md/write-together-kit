@@ -3,6 +3,9 @@ title: "House rules for writing a group project together"
 niv:
   version: 1
   icon: ph:handshake:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project.png
   properties:
     - id: title
       label: Title

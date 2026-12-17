@@ -3,6 +3,9 @@ title: "How we run a project: a team process template"
 niv:
   version: 1
   icon: ph:briefcase:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-how-we-work.png
   properties:
     - id: title
       label: Title

@@ -3,6 +3,9 @@ title: "Group project brief: a filled-in example"
 niv:
   version: 1
   icon: ph:clipboard-text:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project-example.png
   properties:
     - id: title
       label: Title

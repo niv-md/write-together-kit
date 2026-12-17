@@ -3,6 +3,9 @@ title: "Sources list template for a group project"
 niv:
   version: 1
   icon: ph:books:fill:blue
+  cover:
+    type: image
+    url: Attachments/academy/cover-pack-group-project.png
   properties:
     - id: title
       label: Title
