@@ -19,6 +19,11 @@ Templates for three things people write together in a shared Markdown folder: a 
 
 Goes with the Niv Academy guide "How to share Markdown notes with a teammate".
 
+```niv:button
+label: How to share Markdown notes with a teammate
+link: [[How to share Markdown notes with a teammate]]
+```
+
 ## What's inside
 
 | Folder | For | Notes |
